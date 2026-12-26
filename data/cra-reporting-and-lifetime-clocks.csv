@@ -1,0 +1,8 @@
+table,report,applies,length,from,source,what,years
+windows,Early warning,Both,24 hours,Awareness,Article 14(2)(a) and 14(4)(a),,
+windows,Notification,Both,72 hours,Awareness,Article 14(2)(b) and 14(4)(b),,
+windows,Final report,Actively exploited vulnerability,14 days,A corrective or mitigating measure is available,Article 14(2)(c),,
+windows,Final report,Severe incident,One month,The incident notification,Article 14(4)(c),,
+lifetime,,,,,Article 13(8),Minimum support period,5
+lifetime,,,,,Article 13(9),Each security update available,10
+lifetime,,,,,Article 13(13),Documentation kept,10

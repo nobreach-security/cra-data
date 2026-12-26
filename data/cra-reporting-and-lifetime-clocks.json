@@ -1,0 +1,192 @@
+{
+ "name": "CRA clocks: every reporting deadline and lifetime date, counted for you",
+ "question": "When are our CRA reports due, and until when must we support a product and keep its updates and files?",
+ "url": "https://www.nobreachsecurity.com/tools/cra-reporting-and-lifetime-clocks/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, the Cyber Resilience Act gives a manufacturer 24 hours from becoming aware of an actively exploited vulnerability or a severe incident to file an early warning, and 72 hours to file the notification. The final report is due no later than 14 days after a corrective or mitigating measure is available for a vulnerability, and within one month after the notification for a severe incident. A product must be supported for at least five years unless it is expected to be in use for less, each security update must stay available for 10 years after issue, and the documentation must be kept for 10 years after placing on the market, or until the end of support if that is later. Reporting has applied since 11 September 2026, also to products placed on the market earlier, and the rest of the regulation applies from 11 December 2027, 367 days after the date of these rules.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T00:00:00Z",
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act), Articles 13, 14, 64, 69 and 71",
+   "publisher": "Official Journal of the European Union, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+   "terms": "EU legal text published on EUR-Lex, reusable free of charge with the source acknowledged under Commission Decision 2011/833/EU. Only the Official Journal edition is authentic. We paraphrase and quote nothing.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Regulation (EEC, Euratom) No 1182/71 determining the rules applicable to periods, dates and time limits, Article 3",
+   "publisher": "Official Journal of the European Union, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/1971/1182/oj/eng",
+   "terms": "EU legal text published on EUR-Lex, reusable free of charge with the source acknowledged under Commission Decision 2011/833/EU. Only the Official Journal edition is authentic. We paraphrase and quote nothing.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Commission guidance C(2026) 6013 on the Cyber Resilience Act, points 211 to 214 on awareness",
+   "publisher": "European Commission, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/C/2026/6013",
+   "terms": "EU legal text published on EUR-Lex, reusable free of charge with the source acknowledged under Commission Decision 2011/833/EU. Only the Official Journal edition is authentic. We paraphrase and quote nothing.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Cyber Resilience Act: reporting obligations (page updated 23 November 2026)",
+   "publisher": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+   "terms": "European Commission web page, reusable with attribution under the Commission's reuse policy. Read by hand for the facts named on this page; no text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Single Reporting Platform: frequently asked questions (updated 15 October 2026)",
+   "publisher": "ENISA",
+   "url": "https://www.enisa.europa.eu/topics/product-security/single-reporting-platform-srp/frequently-asked-questions",
+   "terms": "ENISA web page, reusable with the source acknowledged under ENISA's legal notice. Read by hand; no text is copied.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "The windows are copied from Article 14 of the Cyber Resilience Act as constants in this page: an early warning within 24 hours of becoming aware, a notification within 72 hours, and a final report no later than 14 days after a corrective or mitigating measure is available (exploited vulnerability) or within one month after the notification (severe incident).",
+  "Our first reading, shown first, adds 24 and 72 real hours to the instant you enter, computed in UTC so that a change of clocks cannot move a deadline. Your zone's daylight saving rules come from your own browser's time zone data.",
+  "Our second reading applies the EU rule on periods, Regulation 1182/71: the hour of the event is not counted, a period in days or months ends with the last hour of its last day, a month ends on the same date of the next month or on that month's last day, and a last day on a Saturday or Sunday moves to the next working day.",
+  "A local time that occurs twice, or not at all, on the night clocks change is read as the earlier instant, so every deadline counted from it is the earlier one.",
+  "The lifetime clock applies Article 13: support for at least five years from placing on the market unless the product is expected to be in use for less, each security update available for 10 years after issue or until the end of support if later, and the documentation kept for 10 years after placing or until the end of support if later."
+ ],
+ "limits": [
+  "When a manufacturer becomes aware is a judgement on the facts. The Commission guidance speaks of a reasonable degree of certainty after a first assessment, and the clock can only count from the moment you enter.",
+  "Neither the Commission's reporting page nor ENISA's platform questions say that Regulation 1182/71 governs these periods, so plan to the first reading and treat the second as a reading, not a margin.",
+  "Public holidays differ by member state and are not modelled.",
+  "ENISA's platform questions say its 72 hour counter is informational and shows a date 48 hours after the early warning is filed, not 72 hours after awareness, so the platform can show other times than this page.",
+  "This page is not the reporting platform. It files nothing, and it is information, not legal advice."
+ ],
+ "figures": [
+  {
+   "id": "early",
+   "label": "Early warning after awareness",
+   "value": 24,
+   "unit": "hours"
+  },
+  {
+   "id": "notify",
+   "label": "Notification after awareness",
+   "value": 72,
+   "unit": "hours"
+  },
+  {
+   "id": "final",
+   "label": "Final report after a fix",
+   "value": 14,
+   "unit": "days"
+  },
+  {
+   "id": "support",
+   "label": "Minimum support period",
+   "value": 5,
+   "unit": "years"
+  },
+  {
+   "id": "full",
+   "label": "Days to full application",
+   "value": 367,
+   "unit": "days"
+  }
+ ],
+ "tables": [
+  {
+   "id": "windows",
+   "title": "Reporting deadlines of Article 14",
+   "columns": [
+    {
+     "key": "report",
+     "label": "Report"
+    },
+    {
+     "key": "applies",
+     "label": "Applies to"
+    },
+    {
+     "key": "length",
+     "label": "Length"
+    },
+    {
+     "key": "from",
+     "label": "Counted from"
+    },
+    {
+     "key": "source",
+     "label": "Source"
+    }
+   ],
+   "rows": [
+    {
+     "report": "Early warning",
+     "applies": "Both",
+     "length": "24 hours",
+     "from": "Awareness",
+     "source": "Article 14(2)(a) and 14(4)(a)"
+    },
+    {
+     "report": "Notification",
+     "applies": "Both",
+     "length": "72 hours",
+     "from": "Awareness",
+     "source": "Article 14(2)(b) and 14(4)(b)"
+    },
+    {
+     "report": "Final report",
+     "applies": "Actively exploited vulnerability",
+     "length": "14 days",
+     "from": "A corrective or mitigating measure is available",
+     "source": "Article 14(2)(c)"
+    },
+    {
+     "report": "Final report",
+     "applies": "Severe incident",
+     "length": "One month",
+     "from": "The incident notification",
+     "source": "Article 14(4)(c)"
+    }
+   ]
+  },
+  {
+   "id": "lifetime",
+   "title": "Lifetime durations of Article 13",
+   "columns": [
+    {
+     "key": "what",
+     "label": "What"
+    },
+    {
+     "key": "years",
+     "label": "Years"
+    },
+    {
+     "key": "source",
+     "label": "Source"
+    }
+   ],
+   "rows": [
+    {
+     "what": "Minimum support period",
+     "years": 5,
+     "source": "Article 13(8)"
+    },
+    {
+     "what": "Each security update available",
+     "years": 10,
+     "source": "Article 13(9)"
+    },
+    {
+     "what": "Documentation kept",
+     "years": 10,
+     "source": "Article 13(13)"
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/cra-reporting-and-lifetime-clocks/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/cra-reporting-and-lifetime-clocks/data.csv"
+}

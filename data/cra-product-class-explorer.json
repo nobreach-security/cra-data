@@ -1,0 +1,305 @@
+{
+ "name": "CRA product classes: default, important or critical, and what follows",
+ "question": "Is my product default, important (class I or II) or critical under the CRA, and what changes if it is?",
+ "url": "https://www.nobreachsecurity.com/tools/cra-product-class-explorer/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, the Cyber Resilience Act lists 26 categories of important and critical products: 19 in class I and 4 in class II in Annex III, and 3 critical categories in Annex IV. Every other product in scope is in the default class, where the manufacturer's own internal control is enough to show conformity. The class follows the product's core functionality, not the components inside it, and Implementing Regulation (EU) 2025/2392 describes each category in technical terms. Class II and critical products always need a third party; class I products need one unless a harmonised standard, common specification or certification scheme is applied in full, and no CRA harmonised standard had been referenced in the Official Journal as of 9 December 2026.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T00:00:00Z",
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act), Articles 7, 8 and 32, Annexes III and IV",
+   "publisher": "Official Journal of the European Union, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+   "terms": "EU legal text published on EUR-Lex, reusable free of charge with the source acknowledged under Commission Decision 2011/833/EU. Only the Official Journal edition is authentic. We paraphrase and quote nothing.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Commission Implementing Regulation (EU) 2025/2392 on the technical description of the categories of important and critical products",
+   "publisher": "Official Journal of the European Union, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202502392",
+   "terms": "EU legal text published on EUR-Lex, reusable free of charge with the source acknowledged under Commission Decision 2011/833/EU. Only the Official Journal edition is authentic. We paraphrase and quote nothing.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Commission guidance C(2026) 6013 on the Cyber Resilience Act, point 145 and example 63",
+   "publisher": "European Commission, EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/C/2026/6013",
+   "terms": "EU legal text published on EUR-Lex, reusable free of charge with the source acknowledged under Commission Decision 2011/833/EU. Only the Official Journal edition is authentic. We paraphrase and quote nothing.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Cyber Resilience Act: standardisation (page updated 23 November 2026)",
+   "publisher": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+   "terms": "European Commission web page, reusable with attribution under the Commission's reuse policy. Read by hand; no text is copied.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "The 26 categories are entered by hand from Annex III and Annex IV of the Cyber Resilience Act, each paraphrased in our own words, with the annex point it summarises.",
+  "Where we checked the technical descriptions of Implementing Regulation (EU) 2025/2392 and the Commission guidance, a card adds what they say about scope and borderline cases.",
+  "The everyday products in the explorer are mapped by us to the category their core functionality usually matches. The mapping is a starting point that you confirm against the category text.",
+  "The conformity route follows Article 32 for each class, with the open source exception of Article 32(5) and the state of harmonised standards and delegated acts as of the date of these rules."
+ ],
+ "limits": [
+  "Our product list and its mapping are ours and will miss products and variants. A product that seems to fit two categories needs a reasoned answer, not a lookup.",
+  "The cards paraphrase the legal text. The annexes and the implementing regulation decide, and the Commission may amend the annexes by delegated act.",
+  "The page does not decide whether the regulation applies at all; exclusions such as medical devices and vehicles come first.",
+  "This page is information, not legal advice."
+ ],
+ "figures": [
+  {
+   "id": "listed",
+   "label": "Listed categories",
+   "value": 26
+  },
+  {
+   "id": "class-1",
+   "label": "Important, class I",
+   "value": 19,
+   "unit": "categories"
+  },
+  {
+   "id": "class-2",
+   "label": "Important, class II",
+   "value": 4,
+   "unit": "categories"
+  },
+  {
+   "id": "critical",
+   "label": "Critical",
+   "value": 3,
+   "unit": "categories"
+  }
+ ],
+ "tables": [
+  {
+   "id": "categories",
+   "title": "The 26 categories of Annexes III and IV",
+   "columns": [
+    {
+     "key": "class",
+     "label": "Class"
+    },
+    {
+     "key": "annex",
+     "label": "Annex"
+    },
+    {
+     "key": "point",
+     "label": "Point"
+    },
+    {
+     "key": "category",
+     "label": "Category, in our words"
+    }
+   ],
+   "rows": [
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 1,
+     "category": "Identity and privileged access management"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 2,
+     "category": "Browsers, standalone and embedded"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 3,
+     "category": "Password managers"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 4,
+     "category": "Anti malware software"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 5,
+     "category": "VPN products"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 6,
+     "category": "Network management systems"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 7,
+     "category": "SIEM systems"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 8,
+     "category": "Boot managers"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 9,
+     "category": "PKI and certificate issuance software"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 10,
+     "category": "Physical and virtual network interfaces"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 11,
+     "category": "Operating systems"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 12,
+     "category": "Routers, internet modems and switches"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 13,
+     "category": "Microprocessors with security functions"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 14,
+     "category": "Microcontrollers with security functions"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 15,
+     "category": "ASICs and FPGAs with security functions"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 16,
+     "category": "Smart home virtual assistants"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 17,
+     "category": "Smart home products with security functions"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 18,
+     "category": "Connected toys that interact or track"
+    },
+    {
+     "class": "Important product, class I",
+     "annex": "Annex III, class I",
+     "point": 19,
+     "category": "Health monitoring and children's wearables"
+    },
+    {
+     "class": "Important product, class II",
+     "annex": "Annex III, class II",
+     "point": 1,
+     "category": "Hypervisors and container runtimes"
+    },
+    {
+     "class": "Important product, class II",
+     "annex": "Annex III, class II",
+     "point": 2,
+     "category": "Firewalls, intrusion detection and prevention"
+    },
+    {
+     "class": "Important product, class II",
+     "annex": "Annex III, class II",
+     "point": 3,
+     "category": "Tamper resistant microprocessors"
+    },
+    {
+     "class": "Important product, class II",
+     "annex": "Annex III, class II",
+     "point": 4,
+     "category": "Tamper resistant microcontrollers"
+    },
+    {
+     "class": "Critical product",
+     "annex": "Annex IV",
+     "point": 1,
+     "category": "Hardware devices with security boxes"
+    },
+    {
+     "class": "Critical product",
+     "annex": "Annex IV",
+     "point": 2,
+     "category": "Smart meter gateways and advanced security devices"
+    },
+    {
+     "class": "Critical product",
+     "annex": "Annex IV",
+     "point": 3,
+     "category": "Smartcards and secure elements"
+    }
+   ]
+  },
+  {
+   "id": "classes",
+   "title": "Categories by class",
+   "columns": [
+    {
+     "key": "class",
+     "label": "Class"
+    },
+    {
+     "key": "categories",
+     "label": "Categories"
+    },
+    {
+     "key": "route",
+     "label": "Conformity route"
+    }
+   ],
+   "rows": [
+    {
+     "class": "Default class",
+     "categories": null,
+     "route": "Internal control is enough"
+    },
+    {
+     "class": "Important product, class I",
+     "categories": 19,
+     "route": "Internal control only with a standard applied in full"
+    },
+    {
+     "class": "Important product, class II",
+     "categories": 4,
+     "route": "A third party in every case"
+    },
+    {
+     "class": "Critical product",
+     "categories": 3,
+     "route": "A certificate where required, otherwise the class II routes"
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/cra-product-class-explorer/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/cra-product-class-explorer/data.csv"
+}

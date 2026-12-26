@@ -1,0 +1,534 @@
+{
+ "name": "CRA harmonised standards, where each one stands, and the route it leaves you",
+ "question": "Which CRA standard covers my product category, where is it today, and which conformity route does that leave me?",
+ "url": "https://www.nobreachsecurity.com/tools/cra-standards-and-conformity-route-tracker/",
+ "publisher": {
+  "name": "NoBreach Security",
+  "url": "https://www.nobreachsecurity.com/"
+ },
+ "description": "As of 9 December 2026, none of the 41 standards the Commission requested for the Cyber Resilience Act are cited in the Official Journal, so no CRA standard gives presumption of conformity yet. Two are published: EN 40000-1-1 and EN 40000-1-2, on 18 November 2026. The vulnerability handling standard, FprEN 40000-1-3, is a final draft in formal vote, and its delivery date of 30 November 2026 has passed. The 26 product specific standards are due to the Commission by 31 January 2027, and the generic security requirements by 30 October 2027. Until a standard is cited, class I products need module B with C or module H, and the Regulation applies in full on 11 December 2027, 367 days after the data date.",
+ "dataDate": "2026-12-09",
+ "fetchedAt": "2026-12-09T22:54:37Z",
+ "maxAgeDays": 14,
+ "sample": false,
+ "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
+ "sources": [
+  {
+   "title": "Cellar SPARQL endpoint: acts citing Regulation (EU) 2024/2847 under Regulation (EU) No 1025/2012",
+   "publisher": "Publications Office of the European Union",
+   "url": "https://publications.europa.eu/webapi/rdf/sparql?default-graph-uri=&format=application%2Fsparql-results%2Bjson&query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0ASELECT%20DISTINCT%20%3Flaw%20%3Fcelex%20WHERE%20%7B%0A%20VALUES%20%3Flaw%20%7B%20%2232024R2847%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23string%3E%20%2232014L0053%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23string%3E%20%7D%0A%20%3Fbase%20cdm%3Aresource_legal_id_celex%20%3Flaw%20.%0A%20%3Fstd%20cdm%3Aresource_legal_id_celex%20%2232012R1025%22%5E%5E%3Chttp%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema%23string%3E%20.%0A%20%3Fact%20cdm%3Awork_cites_work%20%3Fbase%20.%0A%20%3Fact%20cdm%3Aresource_legal_based_on_resource_legal%20%3Fstd%20.%0A%20%3Fact%20cdm%3Aresource_legal_id_celex%20%3Fcelex%20.%0A%7D",
+   "terms": "EU legal texts on EUR-Lex and Cellar may be reused free of charge with the source acknowledged (Commission Decision 2011/833/EU). We keep act identifiers only.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act), Articles 8, 27 and 32, Annexes III and IV",
+   "publisher": "Official Journal of the European Union",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+   "terms": "EU legal texts on EUR-Lex and Cellar may be reused free of charge with the source acknowledged (Commission Decision 2011/833/EU). We keep act identifiers only.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Annex to Commission Implementing Decision C(2026) 7861 of 10 November 2026, amending standardisation request M/606",
+   "publisher": "European Commission",
+   "url": "https://ec.europa.eu/transparency/documents-register/api/files/C(2026)7861_1/de00000001090401",
+   "terms": "European Commission web page, reusable with acknowledgement under the Commission's reuse policy. Read for dates and identifiers only; no text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Cyber Resilience Act: standardisation",
+   "publisher": "European Commission",
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/cra-standardisation",
+   "terms": "European Commission web page, reusable with acknowledgement under the Commission's reuse policy. Read for dates and identifiers only; no text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "CRA standards EN 40000-1-1 and EN 40000-1-2 (news of 19 November 2026)",
+   "publisher": "CEN and CENELEC",
+   "url": "https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-11-19-cra-standards-en-40000-1-1-and-en-40000-1-2/",
+   "terms": "News page of the European standards organisations. Read for publication dates only; no standards text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "Project record for FprEN 40000-1-3, vulnerability handling (copy of the CEN record)",
+   "publisher": "iTeh Standards",
+   "url": "https://standards.iteh.ai/catalog/standards/cen/487254bf-baa1-48e9-be33-658b37f6fb90/pren-40000-1-3",
+   "terms": "Public catalogue page. Read for the project stage and its date only; no standards text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "CRA standardisation projects, status December 2026",
+   "publisher": "DIN and DKE",
+   "url": "https://www.dke.de/resource/blob/2435170/ee96d0e14ab1fe1af45708de66510607/normungsprojekte-zum-cra-data.pdf",
+   "terms": "Public overview document. Read for project numbers and subjects only; no text is copied.",
+   "accessed": "2026-12-09"
+  },
+  {
+   "title": "ETSI cybersecurity work for the Cyber Resilience Act",
+   "publisher": "ETSI",
+   "url": "https://www.etsi.org/technologies/cybersecurity-privacy-users/",
+   "terms": "ETSI's terms forbid reproducing its site, so nothing is copied or fetched by script. Facts are entered by hand with a link.",
+   "accessed": "2026-12-09"
+  }
+ ],
+ "method": [
+  "Once a day a script asks the Publications Office's Cellar, the official reuse interface behind EUR-Lex, for every act that cites the Regulation and rests on the standardisation regulation (EU) No 1025/2012, the legal basis of every decision that cites harmonised standards. It keeps the CELEX identifiers only. The same query for the radio equipment directive must return its known decisions, which proves the query still works.",
+  "A standard counts as cited only when such a decision references it in the Official Journal (Article 27(1)). Until then a published standard gives no presumption of conformity.",
+  "The pipeline of the 41 deliverables comes from the annex of the amended standardisation request, the published standards from CEN and CENELEC, the draft numbers from the DIN and DKE project list, and the status of the vulnerability handling draft from the CEN project record. We check every row by hand and print the date beside it.",
+  "Routes follow Article 32(1) to (5), in our own words: default, class I, class II and critical products each have their own list of modules.",
+  "The route finder runs in your browser. Nothing you choose is sent or stored."
+ ],
+ "limits": [
+  "Stage facts are checked by hand and can be days behind the standards bodies. Draft numbers and titles change before publication.",
+  "Delivery dates are the dates by which the standards bodies must deliver to the Commission. They are not citation dates, and we never forecast one.",
+  "Choosing the category is your own reading of your product's core functionality against Annex III and IV and the Commission's technical descriptions. The page does not decide it.",
+  "The daily check finds decisions in the Official Journal. Reading which standards a new decision cites, and any restrictions it sets, is done by hand.",
+  "This is information, not legal advice."
+ ],
+ "figures": [
+  {
+   "id": "cited",
+   "label": "CRA standards cited in the Official Journal",
+   "value": 0
+  },
+  {
+   "id": "published",
+   "label": "CRA standards published",
+   "value": 2
+  },
+  {
+   "id": "requested",
+   "label": "Standards the Commission requested",
+   "value": 41
+  },
+  {
+   "id": "days-to-full",
+   "label": "Days to full application",
+   "value": 367,
+   "unit": "days"
+  }
+ ],
+ "tables": [
+  {
+   "id": "categories",
+   "title": "Product specific CRA standards by Annex III and IV category",
+   "columns": [
+    {
+     "key": "class",
+     "label": "Class"
+    },
+    {
+     "key": "point",
+     "label": "Annex point"
+    },
+    {
+     "key": "category",
+     "label": "Category"
+    },
+    {
+     "key": "standard",
+     "label": "Standard project"
+    },
+    {
+     "key": "line",
+     "label": "Request line"
+    },
+    {
+     "key": "stage",
+     "label": "Stage"
+    },
+    {
+     "key": "due",
+     "label": "Due to the Commission"
+    },
+    {
+     "key": "checked",
+     "label": "Checked on"
+    }
+   ],
+   "rows": [
+    {
+     "class": "Class I",
+     "point": 1,
+     "category": "Identity and privileged access management, access control readers",
+     "standard": "EN 40000-10 (CEN and CENELEC)",
+     "line": 16,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 2,
+     "category": "Standalone and embedded browsers",
+     "standard": "EN 304 617 (ETSI)",
+     "line": 17,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 3,
+     "category": "Password managers",
+     "standard": "EN 304 618 (ETSI)",
+     "line": 18,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 4,
+     "category": "Software that finds, removes or quarantines malware",
+     "standard": "EN 304 619 (ETSI)",
+     "line": 19,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 5,
+     "category": "Virtual private network products",
+     "standard": "EN 304 620 (ETSI), EN 50770-4 (CENELEC)",
+     "line": 20,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 6,
+     "category": "Network management systems",
+     "standard": "EN 304 621 (ETSI), EN 50770-2 (CENELEC)",
+     "line": 21,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 7,
+     "category": "Security information and event management systems",
+     "standard": "EN 304 622 (ETSI), EN 50770-6 (CENELEC)",
+     "line": 22,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 8,
+     "category": "Boot managers",
+     "standard": "EN 304 623 (ETSI)",
+     "line": 23,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 9,
+     "category": "Public key infrastructure and certificate issuance software",
+     "standard": "EN 304 624 (ETSI)",
+     "line": 24,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 10,
+     "category": "Physical and virtual network interfaces",
+     "standard": "EN 304 625 (ETSI), EN 50770-3 (CENELEC)",
+     "line": 25,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 11,
+     "category": "Operating systems",
+     "standard": "EN 304 626 (ETSI)",
+     "line": 26,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 12,
+     "category": "Routers, internet modems and switches",
+     "standard": "EN 304 627 (ETSI), EN 50770-5 (CENELEC)",
+     "line": 27,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 13,
+     "category": "Microprocessors with security functions",
+     "standard": "EN 40001-3 (CEN and CENELEC)",
+     "line": 28,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 14,
+     "category": "Microcontrollers with security functions",
+     "standard": "EN 40001-3 (CEN and CENELEC)",
+     "line": 29,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 15,
+     "category": "ASICs and FPGAs with security functions",
+     "standard": "EN 40004-3 (CEN and CENELEC)",
+     "line": 30,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 16,
+     "category": "Smart home general purpose virtual assistants",
+     "standard": "EN 304 631 (ETSI)",
+     "line": 31,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 17,
+     "category": "Smart home security products: locks, cameras, baby monitors, alarms",
+     "standard": "EN 304 632 (ETSI)",
+     "line": 32,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 18,
+     "category": "Connected toys with social interaction or location tracking",
+     "standard": "EN 304 633 (ETSI)",
+     "line": 33,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class I",
+     "point": 19,
+     "category": "Personal wearables for health monitoring, or for children",
+     "standard": "EN 304 634 (ETSI)",
+     "line": 34,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class II",
+     "point": 1,
+     "category": "Hypervisors and container runtime systems",
+     "standard": "EN 304 635 (ETSI)",
+     "line": 35,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class II",
+     "point": 2,
+     "category": "Firewalls, intrusion detection and prevention systems",
+     "standard": "EN 304 636 (ETSI), EN 50770-1-1 and EN 50770-1-2 (CENELEC)",
+     "line": 36,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class II",
+     "point": 3,
+     "category": "Tamper resistant microprocessors",
+     "standard": "EN 40002-3 (CEN and CENELEC)",
+     "line": 37,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Class II",
+     "point": 4,
+     "category": "Tamper resistant microcontrollers",
+     "standard": "EN 40002-3 (CEN and CENELEC)",
+     "line": 38,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Critical",
+     "point": 1,
+     "category": "Hardware devices with security boxes",
+     "standard": "EN 40000-11 (CEN and CENELEC)",
+     "line": 39,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Critical",
+     "point": 2,
+     "category": "Smart meter gateways and other advanced security devices",
+     "standard": "EN 40000-9-1 (CEN and CENELEC)",
+     "line": 40,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    },
+    {
+     "class": "Critical",
+     "point": 3,
+     "category": "Smartcards and similar devices, including secure elements",
+     "standard": "EN 40003-3 and EN 18330 (CEN and CENELEC)",
+     "line": 41,
+     "stage": "In development",
+     "due": "2027-01-31",
+     "checked": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "id": "horizontal",
+   "title": "Horizontal CRA standards",
+   "columns": [
+    {
+     "key": "standard",
+     "label": "Standard"
+    },
+    {
+     "key": "subject",
+     "label": "Subject"
+    },
+    {
+     "key": "lines",
+     "label": "Request lines"
+    },
+    {
+     "key": "stage",
+     "label": "Stage"
+    },
+    {
+     "key": "since",
+     "label": "Since"
+    },
+    {
+     "key": "due",
+     "label": "Due"
+    }
+   ],
+   "rows": [
+    {
+     "standard": "EN 40000-1-1",
+     "subject": "Vocabulary (supporting document)",
+     "lines": "Supporting",
+     "stage": "Published, not cited",
+     "since": "2026-11-18",
+     "due": ""
+    },
+    {
+     "standard": "EN 40000-1-2",
+     "subject": "Principles, product risk management and lifecycle activities",
+     "lines": "1",
+     "stage": "Published, not cited",
+     "since": "2026-11-18",
+     "due": "2026-11-30"
+    },
+    {
+     "standard": "FprEN 40000-1-3",
+     "subject": "Vulnerability handling",
+     "lines": "15",
+     "stage": "Formal vote",
+     "since": "2026-11-19",
+     "due": "2026-11-30"
+    },
+    {
+     "standard": "EN 40000-1-4",
+     "subject": "Generic security requirements, Annex I Part I point 2",
+     "lines": "2 to 14",
+     "stage": "In development",
+     "since": "",
+     "due": "2027-10-30"
+    }
+   ]
+  },
+  {
+   "id": "stages",
+   "title": "Request lines by stage",
+   "columns": [
+    {
+     "key": "stage",
+     "label": "Stage"
+    },
+    {
+     "key": "lines",
+     "label": "Request lines"
+    }
+   ],
+   "rows": [
+    {
+     "stage": "In development",
+     "lines": 39
+    },
+    {
+     "stage": "Formal vote",
+     "lines": 1
+    },
+    {
+     "stage": "Published, not cited",
+     "lines": 1
+    },
+    {
+     "stage": "Cited in the Official Journal",
+     "lines": 0
+    }
+   ]
+  },
+  {
+   "id": "oj",
+   "title": "Daily Official Journal check",
+   "columns": [
+    {
+     "key": "check",
+     "label": "Check"
+    },
+    {
+     "key": "acts",
+     "label": "Acts found"
+    }
+   ],
+   "rows": [
+    {
+     "check": "Decisions citing the Cyber Resilience Act under Regulation 1025/2012",
+     "acts": 0
+    },
+    {
+     "check": "Control: decisions citing the radio equipment directive",
+     "acts": 13
+    }
+   ]
+  }
+ ],
+ "markdown": "https://www.nobreachsecurity.com/tools/cra-standards-and-conformity-route-tracker/index.md",
+ "csv": "https://www.nobreachsecurity.com/tools/cra-standards-and-conformity-route-tracker/data.csv"
+}

@@ -1,0 +1,31 @@
+table,class,annex,point,category,categories,route
+categories,"Important product, class I","Annex III, class I",1,Identity and privileged access management,,
+categories,"Important product, class I","Annex III, class I",2,"Browsers, standalone and embedded",,
+categories,"Important product, class I","Annex III, class I",3,Password managers,,
+categories,"Important product, class I","Annex III, class I",4,Anti malware software,,
+categories,"Important product, class I","Annex III, class I",5,VPN products,,
+categories,"Important product, class I","Annex III, class I",6,Network management systems,,
+categories,"Important product, class I","Annex III, class I",7,SIEM systems,,
+categories,"Important product, class I","Annex III, class I",8,Boot managers,,
+categories,"Important product, class I","Annex III, class I",9,PKI and certificate issuance software,,
+categories,"Important product, class I","Annex III, class I",10,Physical and virtual network interfaces,,
+categories,"Important product, class I","Annex III, class I",11,Operating systems,,
+categories,"Important product, class I","Annex III, class I",12,"Routers, internet modems and switches",,
+categories,"Important product, class I","Annex III, class I",13,Microprocessors with security functions,,
+categories,"Important product, class I","Annex III, class I",14,Microcontrollers with security functions,,
+categories,"Important product, class I","Annex III, class I",15,ASICs and FPGAs with security functions,,
+categories,"Important product, class I","Annex III, class I",16,Smart home virtual assistants,,
+categories,"Important product, class I","Annex III, class I",17,Smart home products with security functions,,
+categories,"Important product, class I","Annex III, class I",18,Connected toys that interact or track,,
+categories,"Important product, class I","Annex III, class I",19,Health monitoring and children's wearables,,
+categories,"Important product, class II","Annex III, class II",1,Hypervisors and container runtimes,,
+categories,"Important product, class II","Annex III, class II",2,"Firewalls, intrusion detection and prevention",,
+categories,"Important product, class II","Annex III, class II",3,Tamper resistant microprocessors,,
+categories,"Important product, class II","Annex III, class II",4,Tamper resistant microcontrollers,,
+categories,Critical product,Annex IV,1,Hardware devices with security boxes,,
+categories,Critical product,Annex IV,2,Smart meter gateways and advanced security devices,,
+categories,Critical product,Annex IV,3,Smartcards and secure elements,,
+classes,Default class,,,,,Internal control is enough
+classes,"Important product, class I",,,,19,Internal control only with a standard applied in full
+classes,"Important product, class II",,,,4,A third party in every case
+classes,Critical product,,,,3,"A certificate where required, otherwise the class II routes"

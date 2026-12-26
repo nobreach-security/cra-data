@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "EU Cyber Resilience Act open data"
+abstract: "EU Cyber Resilience Act data: every reporting deadline and lifetime period, the important and critical product classes, and the status of each requested harmonised standard. CSV and JSON, CC BY 4.0."
+authors:
+  - name: "NoBreach Security"
+    website: "https://www.nobreachsecurity.com/"
+license: CC-BY-4.0
+url: "https://www.nobreachsecurity.com/tools/cra-reporting-and-lifetime-clocks/"
+keywords:
+  - "Cyber Resilience Act"
+  - "CRA"
+  - "Regulation (EU) 2024/2847"
+  - "product security"
+  - "open data"
