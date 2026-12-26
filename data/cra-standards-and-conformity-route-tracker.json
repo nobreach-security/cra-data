@@ -6,9 +6,9 @@
   "name": "NoBreach Security",
   "url": "https://www.nobreachsecurity.com/"
  },
- "description": "As of 9 December 2026, none of the 41 standards the Commission requested for the Cyber Resilience Act are cited in the Official Journal, so no CRA standard gives presumption of conformity yet. Two are published: EN 40000-1-1 and EN 40000-1-2, on 18 November 2026. The vulnerability handling standard, FprEN 40000-1-3, is a final draft in formal vote, and its delivery date of 30 November 2026 has passed. The 26 product specific standards are due to the Commission by 31 January 2027, and the generic security requirements by 30 October 2027. Until a standard is cited, class I products need module B with C or module H, and the Regulation applies in full on 11 December 2027, 367 days after the data date.",
- "dataDate": "2026-12-09",
- "fetchedAt": "2026-12-09T22:54:37Z",
+ "description": "As of 26 December 2026, none of the 41 standards the Commission requested for the Cyber Resilience Act are cited in the Official Journal, so no CRA standard gives presumption of conformity yet. Two are published: EN 40000-1-1 and EN 40000-1-2, on 18 November 2026. The vulnerability handling standard, FprEN 40000-1-3, is a final draft in formal vote, and its delivery date of 30 November 2026 has passed. The 26 product specific standards are due to the Commission by 31 January 2027, and the generic security requirements by 30 October 2027. Until a standard is cited, class I products need module B with C or module H, and the Regulation applies in full on 11 December 2027, 350 days after the data date.",
+ "dataDate": "2026-12-26",
+ "fetchedAt": "2026-12-26T19:49:43Z",
  "maxAgeDays": 14,
  "sample": false,
  "use": "Aggregates computed by the publisher from the public sources listed. Quote them with the data date and a link to the page. The sources keep their own terms.",
@@ -103,7 +103,7 @@
   {
    "id": "days-to-full",
    "label": "Days to full application",
-   "value": 367,
+   "value": 350,
    "unit": "days"
   }
  ],
@@ -524,7 +524,7 @@
     },
     {
      "check": "Control: decisions citing the radio equipment directive",
-     "acts": 13
+     "acts": 14
     }
    ]
   }
